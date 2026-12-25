@@ -49,7 +49,7 @@ window.SITE_CONFIG = {
     ctaPrincipal: "Demander un devis gratuit",
     ctaSecondaire: "Découvrir nos réalisations",
     image: "images/hero.jpg",
-    imageAlt: "Atelier de menuiserie avec escalier en chêne massif et établi artisanal",
+    imageAlt: "Menuisier rabotant une pièce de bois massif au rabot à main avec copeaux sur l'établi",
     chiffresCles: [
       { valeur: "14 ans", label: "de savoir-faire local" },
       { valeur: "4,9 / 5", label: "sur 64 avis Google" },
@@ -122,20 +122,23 @@ window.SITE_CONFIG = {
     items: [
       {
         image: "images/real-1.jpg",
-        titre: "Bibliothèque toute hauteur & coin bureau",
+        alt: "Dressing sur mesure avec étagères en bois sombre, tiroirs intégrés, éclairage LED et porte plaquée noyer",
+        titre: "Dressing sur mesure & rangements LED",
         lieu: "Saint-Sébastien-sur-Loire (44230)",
         categorie: "Agencement",
-        description: "Ensemble sur mesure en chêne massif huilé mat, niche centrale avec miroir cintré et tiroirs à fermeture amortie."
+        description: "Aménagement complet d'un dressing en panneaux anthracite et placage bois naturel, étagères rétroéclairées et bloc-porte assorti."
       },
       {
         image: "images/real-2.jpg",
-        titre: "Terrasse douglas & pergola charpentée",
+        alt: "Terrasse en lames de bois naturel devant une maison contemporaine à façade sombre avec pergola",
+        titre: "Terrasse en lames bois & pergola contemporaine",
         lieu: "Vertou (44120)",
         categorie: "Extérieur",
-        description: "Terrasse sur lambourdes classe 4 et pergola sur mesure en douglas hors aubier, fixations invisibles inox."
+        description: "Terrasse bois posée sur structure lambourdée avec évacuation de l'eau et pergola ajourée prolongeant la pièce de vie."
       }
     ]
   },
+  creditsPhotos: "Photographies de démonstration libres de droits via Pexels.",
   avisGoogle: {
     note: "4,9",
     nombre: 64,
